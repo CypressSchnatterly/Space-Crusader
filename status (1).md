@@ -2,15 +2,15 @@
 
 #### Your name
 
-TODO
+Cypress Schnatterly
 
 #### Your section leader's name
 
-TODO
+Cypress Schnatterly
 
 #### Project title
 
-TODO
+Space Crusader
 
 ***
 
@@ -18,12 +18,12 @@ Short answers for the below questions suffice. If you want to alter your plan fo
 
 #### What have you done for your project so far?
 
-TODO
+I've done most of the coding and most of the functions of how the game works so far.
 
 #### What have you not done for your project yet?
 
-TODO
+I haven't finished some of the small details about the game that makes it all work together and some of the design of the game.
 
 #### What problems, if any, have you encountered?
 
-TODO
+It was a huge problem for a while getting the spaceship to shoot the lasers and hit the objects to damage or destroy them while also allowing the lasers to go off the screen if they missed the target.
