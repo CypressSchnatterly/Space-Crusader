@@ -1,30 +1,27 @@
-CampusPilot: College Study Planner
+Space Crusader
 
 Project Idea
 
-CampusPilot is a program that helps college students organize assignments, manage deadlines, plan study time, and track grades.
-Problem
+Space Crusader is a game where you are a spaceship, and you use the WASD/arrow keys to move around and the space bar or J key to shoot a blaster from the ship that damages the enemy spaceships and you gain points the better you do and there is a boss every once in a while. You also can have upgrades that drop from the enemy when they are fully eliminated.
 
-College students often struggle to manage their time and keep track of assignments and exams.
-Solution
-
-CampusPilot will help students organize their schoolwork and decide which assignments to complete first.
+This is just a fun game that can keep you busy as well as giving you the arcade style of gaming
+This can be for all ages and is just a little distraction if you need something to do
 
 Main Features:
-1. Add and track assignments.
+1. Move in any direction
 
-2. Prioritize assignments by due date.
+2. Blaster upgrades for faster bullets or more shots
 
-3. Create a study schedule.
+3. Enemy targets who try and shoot you as well 
 
-4. Calculate grades and needed test scores.
+4. Boss opponents that are harder and more challenging to defeat
 
-5. Save information for later.
+5. Compete with friends to see who gets a better score
 
 How It Will Work
 
-I will use programming concepts from class, such as variables, loops, functions, and conditionals, to build the program.
+I will use programming concepts from class, as well as research on different games and other information to build this game in python
 Goal
 
-My goal is to create a useful program that makes college life easier and helps students stay organized.
+My goal is to create a fun game for everyone to enjoy but is also difficult to make work to push myself to build a great game
 
