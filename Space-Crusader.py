@@ -1,6 +1,6 @@
 """
-ORBITAL: LAST LIGHT
-A complete, single-file arcade survival game built with Python's standard library.
+Space Crusader
+A complete, single file arcade survival game built with Python's standard library.
 Run in Python IDLE: open this file, then press F5.
 No installs, assets, or API keys required.
 """
@@ -25,10 +25,10 @@ PURPLE = "#9d7bff"
 GREEN = "#75ffb1"
 
 
-class OrbitalGame:
+class SpaceCrusaderGame:
     def __init__(self, root):
         self.root = root
-        root.title("ORBITAL: LAST LIGHT")
+        root.title("Space Crusader")
         root.resizable(False, False)
         root.configure(bg=BG)
         self.canvas = tk.Canvas(root, width=W, height=H, bg=BG, highlightthickness=0)
@@ -556,7 +556,7 @@ class OrbitalGame:
 
 def main():
     root = tk.Tk()
-    OrbitalGame(root)
+    SpaceCrusaderGame(root)
     root.mainloop()
 
 
